@@ -1,18 +1,28 @@
 {
- "updatedAt": "2026-11-28T10:18:23-05:00",
+ "updatedAt": "2026-11-29T10:14:09-05:00",
  "note": "邮件日报云端归档索引，由 cloudsync.py reports 自动生成。任何终端只读此文件。",
- "count": 30,
+ "count": 31,
  "latest": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "todo": 2,
-  "meeting": 1,
-  "fyi": 7,
+  "meeting": 0,
+  "fyi": 8,
   "total": 10,
-  "file": "Email_Daily_20261128.html",
-  "url": "https://koworkbussy.github.io/workbuddy-stories-v2/reports/Email_Daily_20261128.html",
-  "bytes": 6345
+  "file": "Email_Daily_20261129.html",
+  "url": "https://koworkbussy.github.io/workbuddy-stories-v2/reports/Email_Daily_20261129.html",
+  "bytes": 6007
  },
  "reports": [
+  {
+   "date": "2026-11-29",
+   "todo": 2,
+   "meeting": 0,
+   "fyi": 8,
+   "total": 10,
+   "file": "Email_Daily_20261129.html",
+   "url": "https://koworkbussy.github.io/workbuddy-stories-v2/reports/Email_Daily_20261129.html",
+   "bytes": 6007
+  },
   {
    "date": "2026-11-28",
    "todo": 2,
